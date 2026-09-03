@@ -104,6 +104,15 @@ a:hover { text-decoration: underline; }
   padding: 14px 24px 8px;
 }
 
+.sidebar-note {
+  font-family: 'Inter', sans-serif;
+  font-style: italic;
+  font-size: 13px;
+  color: #8A7658;
+  padding: 0 24px 10px;
+  margin: 0;
+}
+
 .sidebar nav a.home-link {
   display: block;
   padding: 8px 24px;
@@ -365,6 +374,63 @@ a:hover { text-decoration: underline; }
 
 .story-body p { margin: 0 0 20px; color: var(--ink); }
 .story-body p.verse { margin: 0 0 22px; }
+
+.story-body h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: var(--wood-dark);
+  margin: 32px 0 14px;
+}
+.story-body h3:first-child { margin-top: 0; }
+
+.story-body ul.ingredient-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  columns: 2;
+  column-gap: 32px;
+}
+.story-body ul.ingredient-list li {
+  font-size: 17px;
+  color: var(--ink);
+  padding: 5px 0 5px 18px;
+  position: relative;
+  break-inside: avoid;
+}
+.story-body ul.ingredient-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+.recipe-note {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: var(--ink-soft);
+  background: var(--paper-deep);
+  border-left: 3px solid var(--green);
+  padding: 14px 20px;
+  margin: 0 0 28px;
+  border-radius: 0 6px 6px 0;
+}
+
+.recipe-meta {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--ink-faint);
+  margin: 0 0 24px;
+}
+
+@media (max-width: 600px) {
+  .story-body ul.ingredient-list { columns: 1; }
+}
 
 .story-byline {
   font-family: 'Inter', sans-serif;
