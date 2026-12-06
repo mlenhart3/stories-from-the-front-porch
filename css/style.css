@@ -317,6 +317,7 @@ a:hover { text-decoration: underline; }
 
 .playlist-card.spotify .playlist-icon { background: #E9F3E4; color: #2C5220; }
 .playlist-card.apple .playlist-icon { background: #F7E3E9; color: #7A2740; }
+.playlist-card.youtube .playlist-icon { background: #FCE6E6; color: #A1272B; }
 
 .playlist-text { font-family: 'Inter', sans-serif; }
 .playlist-title { font-weight: 600; font-size: 15px; color: var(--ink); }
